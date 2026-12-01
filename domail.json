@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/domail-io/domail-cli/releases/download/v0.1.0/domail_0.1.0_windows_amd64.zip",
+            "bin": [
+                "domail.exe"
+            ],
+            "hash": "4aa5d6ea91fd50582a87b4a582abdc7f886da1a46e969ba205adafab7337fc0e"
+        },
+        "arm64": {
+            "url": "https://github.com/domail-io/domail-cli/releases/download/v0.1.0/domail_0.1.0_windows_arm64.zip",
+            "bin": [
+                "domail.exe"
+            ],
+            "hash": "fcefb8e76cb2b08e5cbc4564414ab92badde48db83af68bfb5a0d6be4aabc17d"
+        }
+    },
+    "homepage": "https://domail.io",
+    "license": "MIT",
+    "description": "Client CLI and MCP server for Domail Cloud \u0026 On-Premise instances"
+}
